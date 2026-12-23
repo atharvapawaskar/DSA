@@ -28,8 +28,11 @@ class Solution {
     }
     public List<List<Integer>> permuteUnique(int[] nums) {
         
-        Arrays.sort(nums);
+       
         List<List<Integer>> answer = new ArrayList<>();
+
+        Arrays.sort(nums);
+
         boolean[] used = new boolean[nums.length];
 
         backtrack(nums,used,new ArrayList<>(),answer);
