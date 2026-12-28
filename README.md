@@ -98,6 +98,7 @@ Progress takes time, and this repository is a record of that process.
 | ------- |
 | [0007-reverse-integer](https://github.com/atharvapawaskar/DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/atharvapawaskar/DSA/tree/master/0009-palindrome-number) |
+| [0258-add-digits](https://github.com/atharvapawaskar/DSA/tree/master/0258-add-digits) |
 ## Two Pointers
 |  |
 | ------- |
@@ -118,4 +119,12 @@ Progress takes time, and this repository is a record of that process.
 |  |
 | ------- |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/atharvapawaskar/DSA/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/atharvapawaskar/DSA/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/atharvapawaskar/DSA/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
