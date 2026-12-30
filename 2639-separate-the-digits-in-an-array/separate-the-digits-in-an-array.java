@@ -5,10 +5,15 @@ class Solution {
 
         for(int num:nums){
 
-            String str = String.valueOf(num);
+            List<Integer> temp = new ArrayList<>();
 
-            for(int i =0;i<str.length();i++){
-                answer.add(str.charAt(i)-'0');
+            while(num>0){
+                temp.add(num%10);
+                num /=10;
+            }
+
+            for(int i = temp.size()-1;i>=0;i--){
+                answer.add(temp.get(i));
             }
         }
         int[] result = new int[answer.size()];
